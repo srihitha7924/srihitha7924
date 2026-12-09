@@ -6,6 +6,7 @@
 ### Frontend Developer | Chimakurthy, Andhra Pradesh, India
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://srihitha-portfolio-olive.vercel.app)
+[![Resume](https://img.shields.io/badge/Resume-View-2E8B57?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1r7vxbH8-UKm2Lt7KF8nf9Z0jDpCmZDaw/view?usp=sharing)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dasari-venkata-sai-srihitha-07a1892ba/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saisrihithadasari@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srihitha7924)
@@ -21,6 +22,7 @@
 - Worked on an AI-powered RAG chatbot using Python and related AI technologies.
 - Skilled in using VS Code, Git and GitHub for development and version control.
 - Good communication, teamwork, time management and adaptability skills.
+
 ---
 
 #### Tech Stack
@@ -155,6 +157,7 @@ Lakireddy Bali Reddy College of Engineering
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://srihitha-portfolio-olive.vercel.app)
+[![Resume](https://img.shields.io/badge/Resume-Download-2E8B57?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1r7vxbH8-UKm2Lt7KF8nf9Z0jDpCmZDaw/view?usp=sharing)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dasari-venkata-sai-srihitha-07a1892ba/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srihitha7924)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saisrihithadasari@gmail.com)
