@@ -7,7 +7,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://srihitha-portfolio-olive.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dasari-venkata-sai-srihitha-07a1892ba/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saisrithadasari@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saisrihithadasari@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srihitha7924)
 
 </div>
@@ -16,14 +16,14 @@
 
 #### About
 
-- Frontend Developer with a strong foundation in programming and web development.
-- Hands-on experience with HTML, CSS, JavaScript, PHP, MySQL and MERN Stack.
-- Experienced in developing an AI-powered RAG chatbot.
-- Interested in building responsive web applications and software solutions.
-
+- Frontend Developer with knowledge of HTML, CSS and JavaScript.
+- Experienced in developing responsive web applications using HTML, CSS and JavaScript.
+- Worked on an AI-powered RAG chatbot using Python and related AI technologies.
+- Skilled in using VS Code, Git and GitHub for development and version control.
+- Good communication, teamwork, time management and adaptability skills.
 ---
 
-#### Tech stack
+#### Tech Stack
 
 **Programming Languages**
 
@@ -65,17 +65,17 @@
 
 ---
 
-#### Featured projects
+#### Featured Projects
 
-| Project | Description | Technologies | Link |
+| Project | Description | Technologies | Links |
 | :--- | :--- | :--- | :--- |
-| **Online Book Store** | Responsive bookstore with interactive navigation and book browsing | HTML, CSS, JavaScript | [Code](https://github.com/srihitha7924/Online-Book-Store) |
-| **Online Book Store – PHP & MySQL** | Bookstore with login, cart, profile, order management and admin functionalities | PHP, MySQL, HTML, CSS, JavaScript | [Code](https://github.com/srihitha7924/Online-Book-Store) |
-| **JaajiTech RAG Chatbot** | AI-powered chatbot with semantic retrieval and context-aware answers | Python, LangChain, LLaMA 3, ChromaDB, HuggingFace Embeddings | [Code](https://github.com/srihitha7924/jaajitech-rag-chatbot) |
+| **Online Book Store** | Responsive bookstore with interactive navigation and book browsing | HTML, CSS, JavaScript | [Live Demo](https://online-book-store-srihitha.netlify.app/) \| [GitHub](https://github.com/srihitha7924/Online-Book-Store) |
+| **Fashion & Lifestyle E-commerce Website** | Responsive e-commerce website with Login, Registration and Product Details pages | HTML, CSS, Git, GitHub | [Live Demo](https://lifestyle-fashion.netlify.app/) \| [GitHub](https://github.com/tarunkumarteja/fashion-lifestyle-Ecommerce) |
+| **JaajiTech RAG Chatbot** | AI-powered chatbot with semantic retrieval and context-aware answers | Python, LangChain, LLaMA 3, ChromaDB, HuggingFace Embeddings | [Live Demo](https://jaajitech-rag-chatbot.streamlit.app/) \| [GitHub](https://github.com/srihitha7924/jaajitech-rag-chatbot) |
 
 ---
 
-#### Internship experience
+#### Internship Experience
 
 **AI & RAG Chatbot Intern – Jaaji Software Technologies**
 
@@ -85,9 +85,11 @@ May 15, 2025 – June 26, 2025
 - Implemented semantic retrieval using LangChain, ChromaDB and HuggingFace Embeddings.
 - Integrated LLaMA 3 with Ollama for generating relevant responses.
 
-**Technologies:** Python, LangChain, LLaMA 3, ChromaDB, HuggingFace Embeddings
+**Technologies:** Python, LangChain, LLaMA 3, ChromaDB, HuggingFace Embeddings, Ollama
 
-[JaajiTech RAG Chatbot – GitHub](https://github.com/srihitha7924/jaajitech-rag-chatbot)
+**Project Links:**
+
+[Live Demo](https://jaajitech-rag-chatbot.streamlit.app/) | [GitHub Repository](https://github.com/srihitha7924/jaajitech-rag-chatbot)
 
 **MERN Stack Intern – Social Media Platform Development**
 
@@ -122,7 +124,7 @@ Lakireddy Bali Reddy College of Engineering
 
 ---
 
-#### GitHub stats
+#### GitHub Stats
 
 <div align="center">
 
@@ -138,7 +140,7 @@ Lakireddy Bali Reddy College of Engineering
 
 ---
 
-#### Contribution activity
+#### Contribution Activity
 
 <div align="center">
 
@@ -148,14 +150,14 @@ Lakireddy Bali Reddy College of Engineering
 
 ---
 
-#### Let's connect
+#### Let's Connect
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dasari-srihitha-protfolio.lovable.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://srihitha-portfolio-olive.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dasari-venkata-sai-srihitha-07a1892ba/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srihitha7924)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saisrithadasari@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saisrihithadasari@gmail.com)
 
 **Thanks for visiting my profile!**
 
